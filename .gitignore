@@ -1,0 +1,16 @@
+node_modules/
+*.log
+.DS_Store
+Thumbs.db
+
+# Release keys, signatures and the files made to sign with: never in the repository.
+*.pem
+*.key.json
+.bodian-signing/
+sign.js
+sign.test.js
+manifest.json
+manifest.sig
+bodian-reporter-*.json
+.env
+bodian-reporter-*.zip

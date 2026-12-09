@@ -1,0 +1,14 @@
+{
+  "KEYS": [
+    {
+      "name": "main",
+      "fingerprint": "R6k6-hRDS-jSfB-iXyN-Sz86-0vwF-0SPS-PPpf-JT4w-cwXy",
+      "publicKey": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEA9BnL79J1dc2I0K0tTWZZ+7qpiOF8EHGokR9GvyJkEFM=\n-----END PUBLIC KEY-----\n"
+    },
+    {
+      "name": "backup",
+      "fingerprint": "obRL-xEEk-OjG3-NvP1--UG7-CyAm-oXy6-t0da-7Izr-jyFB",
+      "publicKey": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAS5nnh34RN+1PxCullLDOVKsv2kqChkjf6/0NNE641WI=\n-----END PUBLIC KEY-----\n"
+    }
+  ]
+}

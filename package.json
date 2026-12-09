@@ -1,0 +1,13 @@
+{
+  "name": "bodian-reporter",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Report this PC's work to a Bodian Street, and nothing else.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test"
+  }
+}
